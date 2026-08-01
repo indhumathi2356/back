@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" href="collect.css">
+<script src="ind.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+<body>
+<div class="header">
+<div class="nav">
+<img src="https://img.freepik.com/premium-vector/si-logo_940147-158.jpg">
+<ul>
+<li><a href="index.html">home</a></li>
+<li class="dropdown">
+<button onclick="myFunction()" class="dropbtn">dropdown</button>
+<div id="myDropdown" class="dropdown-content">
+<a href="kurtis.html">kurtis</a>
+<a href="hand.html">handbag</a>
+<a href="flower.html">flower</a>
+<a href="kitchen.html">kitchen appliances</a>
+<a href="veg.html">vegetables</a>
+<a href="mobile.html">mobile</a>
+</div>
+</li>
+<li><a href="about.html">about</a></li>
+<li><a href="cont.html">contact</a></li>
+</ul>
+ <input type="text" id="searchInput" placeholder="search product">
+</div>
+</div><br><br>
+<div class="wrapper">
+<div class="product-container" id="productList">
+<div class="product" data-name="nermosa">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQsdEerQlKAz6iguh8cP6Hfqug83sn02Q4G6M-9FYa4c2CriD8xwmOkdr-vOKb2u9jXlN9zDAKumbPh3-FRAGiUBEQJlXW20NYmg9oR0DUJE9aX1P_XHXkwEuYpSaY&usqp=CAc" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Nermosa Women Cotton Block <br>Kurti Pant With Dupatta</h3>
+<p class="product-price">₹699.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="cotton">
+<img src="https://m.media-amazon.com/images/I/91yjNRbSXXL._AC_UY1100_.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Cotton Kurti Set for<br> Women (Kurta with Pant only)</h3>
+<p class="product-price">₹749.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="klosia">
+<img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSqmSRr65uRi0lh-o-yWuRqEZUnN1rhvVcdrKjAR3U0O289azzm7W8961amNG_Nf706oDlHPWSK8IxEg_WUINjkA47c1-R-zAeuN7EKCOyrq1ydl7gdsN8Zxg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Klosia Women's Printed <br>Kurta and Pant Dupatta Set</h3>
+<p class="product-price">₹709.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div><br>
+<div class="product" data-name="anarkali">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ6BehXbEHgh_JUhV-PqZHtGQbtEjXmLBD_-W9PUN90LZGfz0obbLipp03xxDlimKOly9YGA_BVjxAA4oYVUHiDgDMmcYr3l2Y-Bhrc-w6bSDtqeLsKVObR7A" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Klosia Women's Anarkali<br> Kurta and Pant Set</h3>
+<p class="product-price">₹731.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="ethnic">
+<img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSaXgzxnycgHmgiq_RuvZaEoN2WSEz0TSlkunDR7LlykClyFTkApzp9NyZ6ZkzFIsjjRfC-ItynLKWljoSMXoDscc6KDdL-7A" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Women Cotton Printed Kurti <br>| Casual Ethnic Kurta</h3>
+<p class="product-price">₹300.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="granthva">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRWuYkZT6EVZtrO7zBShgNDMdcb3UrlEB0A7MtHA3FpJpYtUJPL7cHVUILwmqbtSwETg9vcD6IGonG3HqkZMvdB0q3eDYygOFn_w3KULwWV-RUWURBvJTzzxQ" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Granthva Women's<br>Anarkali Kurta Set</h3>
+<p class="product-price">₹935.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div><br>
+<div class="product" data-name="fabnex">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSmTCrPvlMLnvYSsmnDq95Tr3SG208RtQId8WU3kfab6Jhg3lt4ev6PV6EVi_ztbGiD_VC3Q2uuUkhYgyymV9j5SQCKHLStBQ9Q1OwcW5bCElgyHY_JWW-tZQ" class="product-img">
+<div class="product-info">
+<h3 class="product-title">FABNEX Women's Kurta <br>Set</h3>
+<p class="product-price">₹489.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="short">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTmKh4MSxDglz7ogdqqrvvHr4Y1eJ1nfb27rgz1gxwDlIQC0CWm_2qj3RTRlnp5jFf9BvXIcZ9pibZYTRRiFYVju5GIZ8pBIcCFHLGnjCT7WYupC-bMzWoi" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Mahira's Comfort Women's <br>Short Kurti</h3>
+<p class="product-price">₹399.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="yash">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQlaibocnFKC_opsKquAGja6GTFQAb739sqsvR7ar6pXOtowU5EwixwOl05rdR3wNhkkYtkVyF1lbCrRSg0NISFg6wPO_i-XkK05lcHhcFFOjVacHdatkaXjb0" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Yash Gallery Women's Solid <br>Short Kurti</h3>
+<p class="product-price">₹500.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div><br>
+<div class="product" data-name="leriya">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRBWFvYCPXv_PF6VJd0KIsCOQxMFFnroav1PvGQf8oIVnQrULQ70XSPw2aw2ehyOrss3XWzybDhOjeCzXM8CMEbAivFDPO9bO2Zgobq93A-YDnAzs5ntdKrNQ" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Leriya Fashion Women's<br> Kurti Set</h3>
+<p class="product-price">₹600.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="co-ord">
+<img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQIrwJh77oDVABPGP790P-cvqJJFM_nKuj_D6jGYfDPETSEeL4P-6OdwSpcB2ak8gX0Z_tgecvLwcA-fpLeVoQRjkQMj3VT0VG-3Xf_2mQPkh2uwQUr6VWY-4c" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Leriya Fashion Co-ord <br>Set</h3>
+<p class="product-price">₹550.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="merira">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSrhjrVkB4MuB_121QCDfrJd2ZpuFa8LdcWja0nzEGD6GkEEicfOizrBxmiira_C8CvzN1O2jm_4uS2Xwnk63GYenPpk6gLXE0-xCieNkwb1Kyv0tGlJiqDmg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Merira Women's Floral <br>Printed Regular Kurta</h3>
+<p class="product-price">₹598.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+</div>
+</div><hr>
+ <div class="section">
+        <div class="part">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjJcjj-V7_mbWk0zfqgyt_Q0DMS2KBUuiu_g&s" alt="">
+        </div>
+        <div class="part">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a><br>
+            <ul class="dropdown">
+            <li><button onclick="myFunction()" class="dropbtn">dropdown</button>
+            <div id="myDropdown" class="dropdown-content">
+            <a href="kurtis.html">kurtis</a>
+            <a href="hand.html">handbag</a>
+            <a href="flower.html">flower</a>
+            <a href="kitchen.html">kitchen appliances</a>
+            <a href="veg.html">vegetables</a>
+            <a href="mobile.html">mobile</a>
+            </div>
+            </li>
+            </ul>
+            <a href="about.html">About</a><br>
+            <a href="cont.html">Contact</a>
+        </div>
+        <div class="part">
+            <h3>Contact</h3>
+            <p>Address:3f/2 arumugam street,<br>chennai, chennai-600 020</p>
+            <p>Phone:7010863322</p>
+            <p>Email:info@isShopping.com</p>
+        </div>
+        <div class="part">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="ship.html">Shipping Policy</a>
+            <a href="term.html">Terms Of Service</a>
+    </div>
+    </div><hr>
+    <div class="footer">
+        <div class="content">&#169; 2025 All right reserved isShopping.com</div>
+    </div><hr>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" href="collect.css">
+<script src="ind.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+<body>
+<div class="header">
+<div class="nav">
+<img src="https://img.freepik.com/premium-vector/si-logo_940147-158.jpg">
+<ul>
+<li><a href="index.html">home</a></li>
+<li class="dropdown">
+<button onclick="myFunction()" class="dropbtn">dropdown</button>
+<div id="myDropdown" class="dropdown-content">
+<a href="kurtis.html">kurtis</a>
+<a href="hand.html">handbag</a>
+<a href="flower.html">flower</a>
+<a href="kitchen.html">kitchen appliances</a>
+<a href="veg.html">vegetables</a>
+<a href="mobile.html">mobile</a>
+</div>
+</li>
+<li><a href="about.html">about</a></li>
+<li><a href="cont.html">contact</a></li>
+</ul>
+ <input type="text" id="searchInput" placeholder="search product">
+</div>
+</div><br><br>
+<div class="wrapper">
+<div class="product-container" id="productList">
+<div class="product" data-name="tosaa">
+<img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQaAS9ZkUIOaCCd-bpBrTswzbd4X_VbkR7yIn38fuQrb_ydLl8gtP90XoXnpwBg3IPB1f_VxkUOWBwrIqG9JIY10PfeSuGiXcsrzc0_WW0Xlo9A7ee6t6bHxg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">TOSAA Triply Mini Kadhai<br><br></h3>
+<p class="product-price">₹549.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="finest">
+<img src="https://m.media-amazon.com/images/I/71rGJr1ipiL.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Finest Stainless Steel Combo <br>Utensils Cookware Sets of 2 Pcs</h3>
+<p class="product-price">₹1,199</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="milton">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTq0C4C_urBJASDX8VWTufUj5zwkYRdXGjtPu6othIDIPxPA0p7V7qaMEX7syrCG7_mGPvT4ZCsvdJe_DFka5uziLXPGSfUIH_LwQht8vfy59JkVqLZRMqcyA" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Milton 5-Piece Maroon Cookware Set</h3>
+<p class="product-price">₹1,449</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div><br>
+<div class="product" data-name="multi">
+<img src="https://m.media-amazon.com/images/I/61kvfc+B3DL.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Lifelong Multi-Purpose <br>Vegetable Chopper</h3>
+<p class="product-price">₹279.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="toaster">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSaGxp6urHsrucy3C0ZL6AvBcsOJOLuUKSDeBInxrOJjHZoe3_S0P0G3lkVSjCfL9RfODNsB9edPbU0IVzRpSA-BZXDDfwVxiveYp42BoNMhwytoo1k0DZmW6Y" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Lifelong LLOT10 10L<br> Oven Toaster Grill</h3>
+<p class="product-price">₹2,199</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="weprove">
+<img src="https://rukminim2.flixcart.com/image/1500/1500/xif0q/electric-kettle/8/4/c/electric-multipurpose-kettle-and-multicooker-with-1-5l-weprove-original-imahhtsayzdkzjfe.jpeg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">WeProve Electric Multipurpose <br> and Multicooker with 1.5L</h3>
+<p class="product-price">₹734.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div><br>
+<div class="product" data-name="carysil">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSmnKbQHnXeQ9TijTw6rwW10B-9-JsQj-akkGekvyysYe3JCKyIRGc0ruhSDMsIuKL9HxGhmn2MKKkQHbrSPFFcawdU7D5G6Cx4J_PjEC2QhEDbRMpZODLFQA" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Carysil Free-Standing Cooking<br> Range FSCR-04</h3>
+<p class="product-price">₹49,999</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="mixer">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTVX8Tdd1-PknxUKixTt1We_ueDSQloAS-r2-ezdlZ-lSal7UCo6PlD23DLD2vKUPvLJwnE-QHQH__9DGBp3wVHnOL25445" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Judge Aura Mixer Grinder<br><br></h3>
+<p class="product-price">₹2,999</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="elica">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRZ-nqXGVF-z1goalgNzWnA9KIYJ6XX37WhS1H0RtkHk13pq2TuJq5rdyu_6bxNTVLJTn6XavHV4pWA0Rf4yKIcVxq7_barWkhYTTOe7vutRChAzbiUl_DJGA" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Elica Flexi 470 Lotus Ind <br>HD Brass 4 Burner Hob</h3>
+<p class="product-price">₹17,999</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div><br>
+<div class="product" data-name="washing">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSlqLz6nsXz7zqWwnOkIawPoo0MybCvCUIjFa0y-Kdx-mlD8zMzPvKe_P8RZxdrxVUVvG1lSKrmvw73KKuz6HXpzawOP9guSl2-_mce9dMu9TTk-W17842YJSk" class="product-img">
+<div class="product-info">
+<h3 class="product-title">LG TX510SWP 10kg Top Load <br>Washing Machine</h3>
+<p class="product-price">₹36,449</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="pigeon">
+<img src="https://rukmini1.flixcart.com/image/xif0q/shopsy-electric-cooker/r/r/x/24-2-24-2-joy-single-pot-automatic-multi-cooker-warmer-pigeon-1-original-imahgzwnp4bxyann.jpeg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Pigeon By Stovekraft Joy Rice <br>Cooker</h3>
+<p class="product-price">₹1,299</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="double door">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSam4JpU0eRb-ARlpMniYKzA85P7J2QVlT08mbrJHUouj9F6rnhhZrafsBYA4H57tm4YX6WgOiRdO5CmoQgeSGg5ZN7argdGb0vG6jKTlc87cFiSE5Z0U2v" class="product-img">
+<div class="product-info">
+<h3 class="product-title">LG 251L Double Door Smart <br>Refrigerator</h3>
+<p class="product-price">₹28,199</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+</div>
+</div><hr>
+ <div class="section">
+        <div class="part">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjJcjj-V7_mbWk0zfqgyt_Q0DMS2KBUuiu_g&s" alt="">
+        </div>
+        <div class="part">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a><br> 
+             <ul class="dropdown">
+             <li><button onclick="myFunction()" class="dropbtn">dropdown</button>
+             <div id="myDropdown" class="dropdown-content">
+             <a href="kurtis.html">kurtis</a>
+             <a href="hand.html">handbag</a>
+             <a href="flower.html">flower</a>
+             <a href="kitchen.html">kitchen appliances</a>
+             <a href="veg.html">vegetables</a>
+             <a href="mobile.html">mobile</a>
+             </div>
+             </li>
+             </ul>
+            <a href="about.html">About</a><br>
+            <a href="cont.html">Contact</a>
+        </div>
+        <div class="part">
+            <h3>Contact</h3>
+            <p>Address:3f/2 arumugam street,<br>chennai, chennai-600 020</p>
+            <p>Phone:7010863322</p>
+            <p>Email:info@isShopping.com</p>
+        </div>
+        <div class="part">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="ship.html">Shipping Policy</a>
+            <a href="term.html">Terms Of Service</a>
+    </div>
+    </div><hr>
+    <div class="footer">
+        <div class="content">&#169; 2025 All right reserved isShopping.com</div>
+    </div><hr>
+</body>
+</html>

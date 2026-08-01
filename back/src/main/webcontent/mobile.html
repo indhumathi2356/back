@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" href="collect.css">
+<script src="ind.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+<body>
+<div class="header">
+<div class="nav">
+<img src="https://img.freepik.com/premium-vector/si-logo_940147-158.jpg">
+<ul>
+<li><a href="index.html">home</a></li>
+<li class="dropdown">
+<button onclick="myFunction()" class="dropbtn">dropdown</button>
+<div id="myDropdown" class="dropdown-content">
+<a href="kurtis.html">kurtis</a>
+<a href="hand.html">handbag</a>
+<a href="flower.html">flower</a>
+<a href="kitchen.html">kitchen appliances</a>
+<a href="veg.html">vegetables</a>
+<a href="mobile.html">mobile</a>
+</div>
+</li>
+<li><a href="about.html">about</a></li>
+<li><a href="cont.html">contact</a></li>
+</ul>
+ <input type="text" id="searchInput" placeholder="search product">
+</div>
+</div><br><br>
+<div class="wrapper">
+<div class="product-container" id="productList">
+<div class="product" data-name="oneplus">
+<img src="https://img-prd-pim.poorvika.com/product/Oneplus-nord-6-5g-fresh-mint-8gb-256gb-Front-Back-View.webp" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Oneplus Nord 6<br><br></h3>
+<p class="product-price">₹37,999</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="oppo">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSAahj-pl3XuzZLdHjpkjvDxLpX96sdS3cINJRtO5i7BldrbG8dKkLVjNTCLBpBC5PFD7xY2An6bH7-DvddaDxdUkyJOWMnE-ja5lb7_RaX51qgE0VABCt-7w" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Oppo Cell Phone A6 Pro <br>8GB+256GB 5G Cappuccino </h3>
+<p class="product-price">₹32,999</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="vivo">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRMGzCYRECxSwB7dPtWNfDLkJAZUWW_l47RlRJ0G22tkVXLZuu3yKC3vy21I5162N1YzwlNPlGpdu__SWZ6Yn3_ufz9npZzbpK-HvjOGpso47r-hxq6-w5H" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Vivo Y31 5G<br><br></h3>
+<p class="product-price">₹15,999</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div><br>
+<div class="product" data-name="apple">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTK1MhJdbUvKmx6DTzMDxhnHODAGeHh2BMjaswH0o9O5JTiCKcQS8cOhdwzXnUJNsG8W4qdC7W_rgxoWdSEMQDtcBExYxwQnZpuE2NAU9nHNx0HPCyGnPJXUA" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Apple iPhone 15 Pro <br>Sealed Packed</h3>
+<p class="product-price">₹67,999</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="realme">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTvAL94EjLpPu7LdAnpxDb3E2MAC4hL_GGcbFWbgWJ53uQ3mP_oKtEjKhMLpKuaXsycz0spK71RrhTC3PcRhi-jEA31Z3F4D8ZgkOxxv61BYN9PJFuuMOmVcw" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Realme 16T 5G Mobile<br> Phone</h3>
+<p class="product-price">₹27,999</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="motorola">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQe7clcsCAq5WwxhKPmZpkTJnypCYWcf2E2pHGoPdNkjCnUv-pxiPRrggPvItUIacjP__xRUpn-szPg4j8pHg5sFiqRGGOsds4UrWBDK_bHL1dRzY74sizD" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Motorola G96 5G Mobile <br>Phone</h3>
+<p class="product-price">₹17,450</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div><br>
+<div class="product" data-name="google">
+<img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSQsO9Lx5yywJrpToNOi0mPtvz2Bq-vdRzzjGsOLOWGbI9h00m5_TlMqYQUkQgGVBkZMkvzi2Ru3DhsENqS321X3VI2oPYOTju0wixa-kSnQqtdAhD8b4SjyUU" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Google Pixel 9a 5G <br>Smartphone</h3>
+<p class="product-price">₹37,450</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="galaxy">
+<img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQOWt-fuEUQavID0URQeKGaXrognm1W-v4XCw-HdvhMyAe2GUq94X8FY26eESUyPfLJAUk0Vco3UhTxdCACPQOw54rAchzA" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Galaxy A36 5G Samsung<br><br></h3>
+<p class="product-price">₹31,999</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="lava">
+<img src="https://s3bg.cashify.in/gpro/uploads/2023/02/16132701/lava-agni-2-5g-back.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Lava Agni 2 5G<br><br></h3>
+<p class="product-price">₹17,999</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div><br>
+<div class="product" data-name="nokia">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQ0zskEpy9erds29WX9s2rfBqGBUNOzvo9sUC7k661fA-ILtwwE4qgI7oObgDtIoB1wZ1LSD-DDnQKriPFEPzE4Nneyqw6jfuVIdRk_Uzmt3w3zOTKIA3DFXo0" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Nokia 2660 Flip 4g Dual <br>Sim Keypad</h3>
+<p class="product-price">₹3,500</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="jio">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQAIR54qD10IqMYUvHl9evI-zqN4T5l6dORuwog6fD9ebxR4bl2MPHTdkclIUVQG0fuAxkqOykqUGQ-GrncnX8U7AlcQi4XQzHkeHA1K82PjBYD_cd87EhjGcs" class="product-img">
+<div class="product-info">
+<h3 class="product-title">JioPhone Prima 4G Keypad <br>Phone</h3>
+<p class="product-price">₹2,000</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="leysky">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTl0PR_-Sqymhw5YgzMfjCayjvOUUeL7FWP4uSwolzLG0z0_QdT6cXbhSagX-70O23ZrXI1fStDZ9PlxjQyLB1bgu7nigBNrhw1CWNbu03GHt-CNJMp0pd23g" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Leysky Gfvie K116 C <br>Mini Keypad Phone</h3>
+<p class="product-price">₹1,500</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+</div>
+</div><hr>
+ <div class="section">
+        <div class="part">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjJcjj-V7_mbWk0zfqgyt_Q0DMS2KBUuiu_g&s" alt="">
+        </div>
+        <div class="part">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a><br>
+            <ul class="dropdown">
+            <li><button onclick="myFunction()" class="dropbtn">dropdown</button>
+            <div id="myDropdown" class="dropdown-content">
+            <a href="kurtis.html">kurtis</a>
+            <a href="hand.html">handbag</a>
+            <a href="flower.html">flower</a>
+            <a href="kitchen.html">kitchen appliances</a>
+            <a href="veg.html">vegetables</a>
+            <a href="mobile.html">mobile</a>
+            </div>
+            </li>
+            </ul>
+            <a href="about.html">About</a><br>
+            <a href="cont.html">Contact</a>
+        </div>
+        <div class="part">
+            <h3>Contact</h3>
+            <p>Address:3f/2 arumugam street,<br>chennai, chennai-600 020</p>
+            <p>Phone:7010863322</p>
+            <p>Email:info@isShopping.com</p>
+        </div>
+        <div class="part">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="ship.html">Shipping Policy</a>
+            <a href="term.html">Terms Of Service</a>
+    </div>
+    </div><hr>
+    <div class="footer">
+        <div class="content">&#169; 2025 All right reserved isShopping.com</div>
+    </div><hr>
+</body>
+</html>

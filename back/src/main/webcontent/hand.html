@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" href="collect.css">
+<script src="ind.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+<body>
+<div class="header">
+<div class="nav">
+<img src="https://img.freepik.com/premium-vector/si-logo_940147-158.jpg">
+<ul>
+<li><a href="index.html">home</a></li>
+<li class="dropdown">
+<button onclick="myFunction()" class="dropbtn">dropdown</button>
+<div id="myDropdown" class="dropdown-content">
+<a href="kurtis.html">kurtis</a>
+<a href="hand.html">handbag</a>
+<a href="flower.html">flower</a>
+<a href="kitchen.html">kitchen appliances</a>
+<a href="veg.html">vegetables</a>
+<a href="mobile.html">mobile</a>
+</div>
+</li>
+<li><a href="about.html">about</a></li>
+<li><a href="cont.html">contact</a></li>
+</ul>
+ <input type="text" id="searchInput" placeholder="search product">
+</div>
+</div><br><br>
+<div class="wrapper">
+<div class="product-container" id="productList">
+<div class="product" data-name="blue">
+<img src="https://m.media-amazon.com/images/I/61LOeB-ug0L._SY625_.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">BLUE WORLD PU <br>Women Handbag<br><br> </h3>
+<p class="product-price">₹468.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="fristo">
+<img src="https://m.media-amazon.com/images/I/81ZNkKCNGZL._SY500_.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Fristo Women's Handbag (Pink)<br><br><br></h3>
+<p class="product-price">₹499.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name=leezel>
+<img src="https://images-eu.ssl-images-amazon.com/images/I/71vqtywagqL._AC_UL165_SR165,165_.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">LEEZEL Women's Girls Wallet  <br>Bag for Mobile Cell Phone Holder</h3>
+<p class="product-price">₹260.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div><br>
+<div class="product" data-name="like">
+<img src="https://m.media-amazon.com/images/I/81pKmNbLHsL._SX500_.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">LIKE STYLE Hand Bags For<br> Women and Girls With Pack</h3>
+<p class="product-price">₹409.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="studded">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSVlWFZ7nMywuhmJN_-EE3L4nWieaP4RajYHV3JArtwjWxkqaKBP_IrVo9bTsYUW7FdIh2h2Ya6l8MdmYG0E_q5-u5-ItOBnKNdfKYRsmvJXCPn-cDKELmWWA" class="product-img">
+<div class="product-info">
+<h3 class="product-title">EXOTIC Studded Hand Bag<br><br></h3>
+<p class="product-price">₹1,190</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="marks">
+<img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSEUDfze-a5X92XkByLBpVRhCm5xTY2bSw2pQMdxlI6VX88YS85Rrd0Nyq7KCnSSWZJ6-k3p6BJ8K19ZnQrQOVDJO-ysTA7Bphxq6kKweNavzBe62UGOfYM" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Marks Women's Slings Handbag<br><br></h3>
+<p class="product-price">₹990.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div><br>
+<div class="product" data-name="myntra">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQPfl62CgAhPB5uEWPAGjbcjE3RvaIVIh10q2K-0JOmoucY43mEhuaCPOzc5kqhghe1BUyOECEIRf2sGjU7JfIYy64_0YIFcibvYsZU9IgC0txgIuhR6yR9zw" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Myntra LIKE STYLE PU <br>Structured Shoulder Bag</h3>
+<p class="product-price">₹1,100</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="handbag">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcR5dxsECM4GXFSvGT36lwTdUg0CSREs_aF-LjZ80V6xqRWtr0JjcHiiS6b_QKCrkCq_ZOYmUWfFKX6w2i1kS14KVX0uLrtEK74o4pxNzGJrNTfy0y_Avkmbnw" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Women Marks Women <br>Lightweight Handbag</h3>
+<p class="product-price">₹990.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="resistant">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRBdGok-7VAQ7rZ1P-eX7QINeUx26miukNkAMVueq4R6dmt70HU5yHo0yXMHuiNRz_PMKhxxiS23haoAsnliAnF1uJ38QPI7P9FCIdpKNw-CeogyVUWFjrh8Q" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Women Marks Women's Water <br>Resistant Handbag</h3>
+<p class="product-price">₹1,100</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div><br>
+<div class="product" data-name="sling bag">
+<img src="https://m.media-amazon.com/images/I/71ZLPA5cajL._SY500_.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Goatter Genuine Leather Casual <br>Sling Bag for Girls and Women</h3>
+<p class="product-price">₹1,999</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="haveglam">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQ6ms1Edm_OKUFhQKRGTgv227C1Wpmt7Zv9KcWQCBCpkZtb6Y22o3tvHw_Twrweetgo1RpLPPsUbC3bLBx1CQOfoE_95BVnKmEhAeiUm9xZc76tjxQQnailqq0" class="product-img">
+<div class="product-info">
+<h3 class="product-title">HaveGlam Women's Canvas <br>Tote Shoulder Bag</h3>
+<p class="product-price">₹249.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="women">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS3LbvRtIJiaJPsHI060_5Ncc2zwhEEbQNDldv13RBmMnVMoPVXHXiTJIneSW2Dhrv1f36NsMDO3ztVjSVd1qvEfT-21hU0SiMfYaZoZsaVPPJ1M4ONSXZJMg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Sling bags for women| <br>Sling ags for girls</h3>
+<p class="product-price">₹449.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+</div>
+</div><hr>
+ <div class="section">
+        <div class="part">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjJcjj-V7_mbWk0zfqgyt_Q0DMS2KBUuiu_g&s" alt="">
+        </div>
+        <div class="part">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a><br>
+            <ul class="dropdown">
+            <li><button onclick="myFunction()" class="dropbtn">dropdown</button>
+            <div id="myDropdown" class="dropdown-content">
+            <a href="kurtis.html">kurtis</a>
+            <a href="hand.html">handbag</a>
+            <a href="flower.html">flower</a>
+            <a href="kitchen.html">kitchen appliances</a>
+            <a href="veg.html">vegetables</a>
+            <a href="mobile.html">mobile</a>
+            </div>
+            </li>
+            </ul>
+            <a href="about.html">About</a><br>
+            <a href="cont.html">Contact</a>
+        </div>
+        <div class="part">
+            <h3>Contact</h3>
+            <p>Address:3f/2 arumugam street,<br>chennai, chennai-600 020</p>
+            <p>Phone:7010863322</p>
+            <p>Email:infoisShopping.com</p>
+        </div>
+        <div class="part">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="ship.html">Shipping Policy</a>
+            <a href="term.html">Terms Of Service</a>
+    </div>
+    </div><hr>
+    <div class="footer">
+        <div class="content">&#169; 2025 All right reserved isShopping.com</div>
+    </div><hr>
+</body>
+</html>

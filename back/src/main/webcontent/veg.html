@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" href="collect.css">
+<script src="ind.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+<body>
+<div class="header">
+<div class="nav">
+<img src="https://img.freepik.com/premium-vector/si-logo_940147-158.jpg">
+<ul>
+<li><a href="ind.html">home</a></li>
+<li class="dropdown">
+<button onclick="myFunction()" class="dropbtn">dropdown</button>
+<div id="myDropdown" class="dropdown-content">
+<a href="kurtis.html">kurtis</a>
+<a href="hand.html">handbag</a>
+<a href="flower.html">flower</a>
+<a href="kitchen.html">kitchen appliances</a>
+<a href="veg.html">vegetables</a>
+<a href="mobile.html">mobile</a>
+</div>
+</li>
+<li><a href="about.html">about</a></li>
+<li><a href="cont.html">contact</a></li>
+</ul>
+ <input type="text" id="searchInput" placeholder="search product">
+</div>
+</div><br><br>
+<div class="wrapper">
+<div class="product-container" id="productList">
+<div class="product" data-name="tomato">
+<img src="https://m.media-amazon.com/images/I/61ZJhcdG7LL._AC_UL320_.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Fresh Tomato - Local, 1kg</h3>
+<p class="product-price">₹30.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="potato">
+<img src="https://m.media-amazon.com/images/I/41QKCkQ2A5L._AC_UL320_.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Fresh Potato, 1kg</h3>
+<p class="product-price">₹28.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="coconut">
+<img src="https://m.media-amazon.com/images/I/61ZRyCB7o5S._AC_UL320_.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Fresh Coconut - Large 1 Pc</h3>
+<p class="product-price">₹25.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div><br>
+<div class="product" data-name="beans">
+<img src="https://m.media-amazon.com/images/I/616pv8Sz-xS._AC_UL320_.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Fresh Beans Haricot, 250 grams</h3>
+<p class="product-price">₹27.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="garlic">
+<img src="https://m.media-amazon.com/images/I/71KmgOL2q4L._SX679_.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Fresh Organic Garlic, 1kg</h3>
+<p class="product-price">₹150.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="tendli">
+<img src="https://m.media-amazon.com/images/I/91zGB7KyBlL._AC_UL320_.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Fresh Organic Tendli, 250 g</h3>
+<p class="product-price">₹30.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div><br>
+<div class="product" data-name="lemon">
+<img src="https://m.media-amazon.com/images/I/61YQzYZ5NxL._SX679_.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Fresh Lemon Grass, 100g</h3>
+<p class="product-price">₹27.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="ginger">
+<img src="https://m.media-amazon.com/images/I/61SCxbFGpWL._SX679_.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Fresh Ginger (Adrak), 100g</h3>
+<p class="product-price">₹25.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="onion">
+<img src="https://m.media-amazon.com/images/I/71kb9uGrSiL._SX679_.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Fresh Onions - Sambar, 1kg</h3>
+<p class="product-price">₹75.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div><br>
+<div class="product" data-name="chow">
+<img src="https://m.media-amazon.com/images/I/81tGfcrQyQL._AC_UL320_.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Fresh Organic Chow Chow, 500g</h3>
+<p class="product-price">₹60.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="banana">
+<img src="https://m.media-amazon.com/images/I/41cpIgTBeLL._AC_UL320_.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Fresh Banana, Stem, 1 Piece</h3>
+<p class="product-price">₹10.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="brinjal">
+<img src="https://m.media-amazon.com/images/I/81Dh6hf3ipL._AC_UL320_.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Fresh Organic Brinjal, Varikatri</h3>
+<p class="product-price">₹30.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+</div>
+</div><hr>
+ <div class="section">
+        <div class="part">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjJcjj-V7_mbWk0zfqgyt_Q0DMS2KBUuiu_g&s" alt="">
+        </div>
+        <div class="part">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a><br>
+            <ul class="dropdown">
+            <li><button onclick="myFunction()" class="dropbtn">dropdown</button>
+            <div id="myDropdown" class="dropdown-content">
+            <a href="kurtis.html">kurtis</a>
+            <a href="hand.html">handbag</a>
+            <a href="flower.html">flower</a>
+            <a href="kitchen.html">kitchen appliances</a>
+            <a href="veg.html">vegetables</a>
+            <a href="mobile.html">mobile</a>
+            </div>
+            </li>
+            </ul>
+            <a href="about.html">About</a><br>
+            <a href="cont.html">Contact</a>
+        </div>
+        <div class="part">
+            <h3>Contact</h3>
+            <p>Address:3f/2 arumugam street,<br>chennai, chennai-600 020</p>
+            <p>Phone:7010863322</p>
+            <p>Email:info@isShopping.com</p>
+        </div>
+        <div class="part">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="ship.html">Shipping Policy</a>
+            <a href="term.html">Terms Of Service</a>
+    </div>
+    </div><hr>
+    <div class="footer">
+        <div class="content">&#169; 2025 All right reserved isShopping.com</div>
+    </div><hr>
+</body>
+</html>

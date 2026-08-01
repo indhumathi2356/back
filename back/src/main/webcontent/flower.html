@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" href="collect.css">
+<script src="ind.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+<body>
+<div class="header">
+<div class="nav">
+<img src="https://img.freepik.com/premium-vector/si-logo_940147-158.jpg">
+<ul>
+<li><a href="index.html">home</a></li>
+<li class="dropdown">
+<button onclick="myFunction()" class="dropbtn">dropdown</button>
+<div id="myDropdown" class="dropdown-content">
+<a href="kurtis.html">kurtis</a>
+<a href="hand.html">handbag</a>
+<a href="flower.html">flower</a>
+<a href="kitchen.html">kitchen appliances</a>
+<a href="veg.html">vegetables</a>
+<a href="mobile.html">mobile</a>
+</div>
+</li>
+<li><a href="about.html">about</a></li>
+<li><a href="cont.html">contact</a></li>
+</ul>
+</div>
+<input type="text" id="searchInput" placeholder="search product">
+</div><br><br>
+<div class="wrapper">
+<div class="product-container" id="productList">
+<div class="product" data-name="purplet">
+<img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSAtzvUoDEQBOe6Yxc5DQKw-h4-bWFkvhk7HAAvrPqlz8HRCQxM659lN3hqoloM-QF5vjVvzL5kyVXlw3zk72nBqj5CQe3prTktBgOHdjqP-38PlBlYVYif0A" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Purplet Artificial Flower <br>for Home Decoration Pack of 2</h3>
+<p class="product-price">₹399.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="divya">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSa9AMb64ynohCmakrcA5E4lMQL1Y3B5QdO9j6l0DXZu_jqtFIJpGz3N-lepoSuaZkF2RMCGWZt6xhsVr-YD7KgHH1BLde2ACSAYWrizG2zQ7qssAa8Ll6FNw" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Divyakosh Artificial Fabric <br>Flower Bunch</h3>
+<p class="product-price">₹479.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="yadava">
+<img src="https://m.media-amazon.com/images/I/61sPtK0+euL.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Yadava 1 Pcs Artificial Rose  <br>Bouquet with Led Light </h3>
+<p class="product-price">₹409.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div><br>
+<div class="product" data-name="valentine">
+<img src="https://m.media-amazon.com/images/I/51pTroCj7PL.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Premium Artificial Flowers <br>Bouquet for Valentine's Day Gift<br><br></h3>
+<p class="product-price">₹230.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="rose">
+<img src="https://m.media-amazon.com/images/I/61uwXFo+VKL.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Incrizma Rose Heart Artificial <br> Flowers Handmade Romantic Gift </h3>
+<p class="product-price">₹777.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="rainbow">
+<img src="https://m.media-amazon.com/images/I/41nhPX7VMkL.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Rose Flower Gift, Rainbow <br>Forever Rose in Glass Dome<br><br></h3>
+<p class="product-price">₹709.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div><br>
+<div class="product" data-name="wedding">
+<img src="https://m.media-amazon.com/images/I/61U-jfIRuFL.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Wedding Bouquets Mandir Pooja <br>DIY Craft Gift Wrapping</h3>
+<p class="product-price">₹229.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="artsy">
+<img src="https://m.media-amazon.com/images/I/71RosJDpNPL.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">ARTSY Artificial Flowers for <br>home decoration dry peony </h3>
+<p class="product-price">₹469.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="peachy">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSgnkkluMaZBfr_prJ_SGxEl_0Xue0TLp_fmolNnZzW6w28AUV_YrFDfndpG2pi8xanBbD3U_8h3OpiH89f7E8Y73vdSnOB" class="product-img">
+<div class="product-info">
+<h3 class="product-title">FlowerAura Peachy Rose <br>Dreams Bouquet</h3>
+<p class="product-price">₹1,200</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div><br>
+<div class="product" data-name="bunch">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSAah6YEoBvjy7iFoOwGuk15kl4c6j2Uj6TAdPKuCC8b0wtjDTQVhINjHBY2tSbzQiHfcJIYoeaA7nV1jXpT7OM9GUE8PbW" class="product-img">
+<div class="product-info">
+<h3 class="product-title">12 Mixed Rose Bunch-buy<br> flowers online</h3>
+<p class="product-price">₹609.00</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="graceful">
+<img src="https://cdnnew.interflora.in/f_auto,q_auto,t_prodl/products/p-graceful-blooms-8-assorted-roses-bouquet-438217-m.jpg" class="product-img">
+<div class="product-info">
+<h3 class="product-title">Graceful blooms- 8 Assorted<br> Roses Bouquet</h3>
+<p class="product-price">₹2,499</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+<div class="product" data-name="igp">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSh7ADJ2Oaccc5GFpFRB-ALUhKBx0FngsZ8F79JeVfQguoYSXBK3cawkipvxEbtoRhBgPoyfjB0W6A3zofXAarY1mElS2nqFw" class="product-img">
+<div class="product-info">
+<h3 class="product-title">IGP Timeless Pink Rose Bouquet<br><br></h3>
+<p class="product-price">₹4,999</p>
+<p class="add-to-cart">Add to Cart</p>
+</div>
+</div>
+</div>
+</div><hr>
+ <div class="section">
+        <div class="part">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjJcjj-V7_mbWk0zfqgyt_Q0DMS2KBUuiu_g&s" alt="">
+        </div>
+        <div class="part">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a><br>
+            <ul class="dropdown">
+             <li><button onclick="myFunction()" class="dropbtn">dropdown</button>
+             <div id="myDropdown" class="dropdown-content">
+              <a href="kurtis.html">kurtis</a>
+              <a href="hand.html">handbag</a>
+              <a href="flower">flower</a>
+              <a href="kitchen.html">kitchen appliances</a>
+              <a href="veg.html">vegetables</a>
+              <a href="mobile.html">mobile</a>
+              </div>
+              </li>
+              </ul>
+            <a href="about.html">About</a><br>
+            <a href="cont.html">Contact</a>
+        </div>
+        <div class="part">
+            <h3>Contact</h3>
+            <p>Address:3f/2 arumugam street,<br>chennai, chennai-600 020</p>
+            <p>Phone:7010863322</p>
+            <p>Email:info@isShopping.com</p>
+        </div>
+        <div class="part">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="ship.html">Shipping Policy</a>
+            <a href="term.html">Terms Of Service</a>
+    </div>
+    </div><hr>
+    <div class="footer">
+        <div class="content">&#169; 2025 All right reserved isShopping.com</div>
+    </div><hr>
+</body>
+</html>
